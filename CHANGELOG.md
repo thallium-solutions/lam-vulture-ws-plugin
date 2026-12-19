@@ -2,6 +2,15 @@
 
 All notable changes to `@lam/vulture/ws-plugin` are documented here.
 
+## [2.1.0] - 2026-12-19
+
+### Changed
+
+- Requires `lamc` 5.0 (`[compatibility] lamc = ">=5.0, <6"`): the compiler
+  written in Lammergeier. No API change. The test runner checks the same
+  range.
+- Pins `@lam/vulture` 3.8.0 (its release for lamc 5.0).
+
 ## [2.0.5] - 2026-11-14
 
 ### Tests

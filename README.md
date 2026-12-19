@@ -12,8 +12,8 @@ overloads, and package classes use `init` constructors.
 
 ## Requirements
 
-- `lamc` 4.0 or newer (`>=4.0, <5`), with `@lam/vulture` 3.0.0.
-- `@lam/vulture` 2.0.2. The Git release is pinned in `lamlib.toml`.
+- `lamc` 5.0 or newer (`>=5.0, <6`).
+- `@lam/vulture` 3.8.0. The Git release is pinned in `lamlib.toml`.
 - A Go toolchain supported by Lammergeier and Gorilla WebSocket v1.5.3.
 
 ## Installation
@@ -21,13 +21,13 @@ overloads, and package classes use `init` constructors.
 Install the tagged Git release:
 
 ```bash
-lamc install https://github.com/thallium-solutions/lam-vulture-ws-plugin.git@2.0.5
+lamc install https://github.com/thallium-solutions/lam-vulture-ws-plugin.git@2.1.0
 ```
 
 After publication to a configured registry:
 
 ```bash
-lamc install @lam/vulture/ws-plugin@2.0.5
+lamc install @lam/vulture/ws-plugin@2.1.0
 ```
 
 Or declare a compatible dependency:
@@ -249,7 +249,7 @@ python3 tests/run_tests.py
 lamc lib run test
 ```
 
-The runner requires `lamc >=4.0, <5`, stages both packages in a temporary
+The runner requires `lamc >=5.0, <6`, stages both packages in a temporary
 consumer-style `extlibs` tree, compiles every `tests/test_*.lam` file without
 cache, executes it, and compares stdout with its `# expect:` directives. It
 performs no registry or network installation.
